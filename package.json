@@ -2,8 +2,12 @@
   "name": "mm-calculator",
   "displayName": "MM Calculator",
   "description": "Calculate CSS Grid card width based on viewport and gaps.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "CodeF",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/itcomindo/MM-Calculator.git"
+  },
   "engines": {
     "vscode": "^1.75.0"
   },
@@ -25,17 +29,15 @@
         "mmCalculator.customDevices": {
           "type": "array",
           "default": [],
-          "description": "Add custom devices. Format: [{\"name\": \"My Device\", \"width\": 500}]",
+          "description": "Add custom devices.",
           "items": {
             "type": "object",
             "properties": {
               "name": {
-                "type": "string",
-                "description": "Device Name"
+                "type": "string"
               },
               "width": {
-                "type": "number",
-                "description": "Viewport Width in px"
+                "type": "number"
               }
             }
           }

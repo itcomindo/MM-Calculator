@@ -1,7 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.activate = activate;
-exports.deactivate = deactivate;
+exports.deactivate = exports.activate = void 0;
 const vscode = require("vscode");
 const CalculatorPanel_1 = require("./CalculatorPanel");
 function activate(context) {
@@ -18,5 +17,7 @@ function activate(context) {
         }
     }));
 }
+exports.activate = activate;
 function deactivate() { }
+exports.deactivate = deactivate;
 //# sourceMappingURL=extension.js.map
